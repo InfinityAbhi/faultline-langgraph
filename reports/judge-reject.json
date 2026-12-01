@@ -1,0 +1,116 @@
+{
+  "question": "How should we operate a reliable retrieval service?",
+  "fingerprint": "7678379c0abd21a143cdcd015f7d27e9a49130e6d6922fdc9eb5cc25ce055bd5",
+  "plan": {
+    "tasks": [
+      {
+        "id": "retrieval",
+        "question": "How do we evaluate retrieval quality?"
+      },
+      {
+        "id": "resilience",
+        "question": "How do we handle worker failures and retry?"
+      },
+      {
+        "id": "operations",
+        "question": "What operational limits and logging are needed?"
+      }
+    ]
+  },
+  "results": {
+    "retrieval": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split.",
+            "source_id": "retrieval",
+            "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split."
+          }
+        ]
+      },
+      "error": null
+    },
+    "resilience": {
+      "task_id": "resilience",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Retry only transient failures with bounded exponential backoff. Keep successful parallel work when another worker fails. Treat missing evidence as missing, and surface partial results explicitly.",
+            "source_id": "resilience",
+            "quote": "Retry only transient failures with bounded exponential backoff. Keep successful parallel work when another worker fails. Treat missing evidence as missing, and surface partial results explicitly."
+          }
+        ]
+      },
+      "error": null
+    },
+    "operations": {
+      "task_id": "operations",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes.",
+            "source_id": "operations",
+            "quote": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes."
+          }
+        ]
+      },
+      "error": null
+    }
+  },
+  "events": {
+    "retrieval:1": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "started_at": 1796084345.941765,
+      "finished_at": 1796084345.973952,
+      "status": "succeeded",
+      "error": null
+    },
+    "resilience:1": {
+      "task_id": "resilience",
+      "attempt": 1,
+      "started_at": 1796084345.942145,
+      "finished_at": 1796084345.97399,
+      "status": "succeeded",
+      "error": null
+    },
+    "operations:1": {
+      "task_id": "operations",
+      "attempt": 1,
+      "started_at": 1796084345.942436,
+      "finished_at": 1796084345.974005,
+      "status": "succeeded",
+      "error": null
+    }
+  },
+  "judgment": {
+    "accepted": false,
+    "rationale": "Injected judgment rejection"
+  },
+  "status": "failed",
+  "coverage": 1.0,
+  "findings": [
+    {
+      "claim": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split.",
+      "source_id": "retrieval",
+      "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split."
+    },
+    {
+      "claim": "Retry only transient failures with bounded exponential backoff. Keep successful parallel work when another worker fails. Treat missing evidence as missing, and surface partial results explicitly.",
+      "source_id": "resilience",
+      "quote": "Retry only transient failures with bounded exponential backoff. Keep successful parallel work when another worker fails. Treat missing evidence as missing, and surface partial results explicitly."
+    },
+    {
+      "claim": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes.",
+      "source_id": "operations",
+      "quote": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes."
+    }
+  ]
+}

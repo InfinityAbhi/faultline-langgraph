@@ -1,0 +1,76 @@
+{
+  "question": "How should we operate a reliable retrieval service?",
+  "fingerprint": "5cccfddc453da7fc6ec10c127c786200a8dd6feb65776b42538d9bbf4004c6d3",
+  "plan": {
+    "tasks": [
+      {
+        "id": "retrieval",
+        "question": "How do we evaluate retrieval quality?"
+      },
+      {
+        "id": "resilience",
+        "question": "How do we handle worker failures and retry?"
+      },
+      {
+        "id": "operations",
+        "question": "What operational limits and logging are needed?"
+      }
+    ]
+  },
+  "results": {
+    "retrieval": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValueError"
+    },
+    "resilience": {
+      "task_id": "resilience",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValueError"
+    },
+    "operations": {
+      "task_id": "operations",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValueError"
+    }
+  },
+  "events": {
+    "retrieval:1": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "started_at": 1796084346.166837,
+      "finished_at": 1796084346.166851,
+      "status": "failed",
+      "error": "ValueError"
+    },
+    "resilience:1": {
+      "task_id": "resilience",
+      "attempt": 1,
+      "started_at": 1796084346.167038,
+      "finished_at": 1796084346.167047,
+      "status": "failed",
+      "error": "ValueError"
+    },
+    "operations:1": {
+      "task_id": "operations",
+      "attempt": 1,
+      "started_at": 1796084346.167261,
+      "finished_at": 1796084346.1672692,
+      "status": "failed",
+      "error": "ValueError"
+    }
+  },
+  "judgment": {
+    "accepted": false,
+    "rationale": "Insufficient successful worker coverage"
+  },
+  "status": "failed",
+  "coverage": 0.0,
+  "findings": []
+}

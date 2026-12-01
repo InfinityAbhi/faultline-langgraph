@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "environment": "macOS arm64, Apple M3 Pro, Python 3.12.13",
+  "tests": {
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_and_lock_sha256": "9ef5751610b4ecab7178ea6862e03434f3f84e5c415e070b1c1a36253aa2b238",
+  "known_dependency_vulnerabilities": 0,
+  "audit_scope": "Installed dependencies; local project excluded from vulnerability database matching. Not a security certification.",
+  "local_models": {
+    "llama3:latest": {
+      "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "parameter_size": "8.0B",
+      "quantization": "Q4_0"
+    },
+    "llama3.2:latest": {
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "parameter_size": "3.2B",
+      "quantization": "Q4_K_M"
+    }
+  },
+  "container_build": "Not run: Docker unavailable",
+  "reports": "Measured local runs; see experiment documentation for limitations."
+}

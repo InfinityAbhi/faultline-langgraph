@@ -1,0 +1,259 @@
+{
+  "backend": "deterministic fixture",
+  "repeats": 5,
+  "purpose": "Control-flow and fault-handling experiment, not a measure of LLM reasoning",
+  "scenarios": [
+    {
+      "scenario": "healthy",
+      "trials": [
+        {
+          "status": "complete",
+          "elapsed_ms": 46.09729198273271,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 43.49091602489352,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 48.1701249955222,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 46.862666960805655,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 44.77033298462629,
+          "coverage": 1.0,
+          "attempts": 3
+        }
+      ],
+      "median_ms": 46.09729198273271
+    },
+    {
+      "scenario": "transient",
+      "trials": [
+        {
+          "status": "complete",
+          "elapsed_ms": 89.37929093372077,
+          "coverage": 1.0,
+          "attempts": 4
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 89.1324169933796,
+          "coverage": 1.0,
+          "attempts": 4
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 88.0490830168128,
+          "coverage": 1.0,
+          "attempts": 4
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 89.84975004568696,
+          "coverage": 1.0,
+          "attempts": 4
+        },
+        {
+          "status": "complete",
+          "elapsed_ms": 91.29145799670368,
+          "coverage": 1.0,
+          "attempts": 4
+        }
+      ],
+      "median_ms": 89.37929093372077
+    },
+    {
+      "scenario": "permanent",
+      "trials": [
+        {
+          "status": "partial",
+          "elapsed_ms": 46.331374906003475,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 45.1801250455901,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 44.48500007856637,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 44.7526250500232,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 45.195374987088144,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        }
+      ],
+      "median_ms": 45.1801250455901
+    },
+    {
+      "scenario": "timeout",
+      "trials": [
+        {
+          "status": "partial",
+          "elapsed_ms": 374.21120796352625,
+          "coverage": 0.6666666666666666,
+          "attempts": 5
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 367.8352920105681,
+          "coverage": 0.6666666666666666,
+          "attempts": 5
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 373.891833005473,
+          "coverage": 0.6666666666666666,
+          "attempts": 5
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 364.3562919460237,
+          "coverage": 0.6666666666666666,
+          "attempts": 5
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 369.15133404545486,
+          "coverage": 0.6666666666666666,
+          "attempts": 5
+        }
+      ],
+      "median_ms": 369.15133404545486
+    },
+    {
+      "scenario": "invalid-citation",
+      "trials": [
+        {
+          "status": "partial",
+          "elapsed_ms": 51.626665983349085,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 46.412041992880404,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 45.83304189145565,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 45.292707975022495,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        },
+        {
+          "status": "partial",
+          "elapsed_ms": 44.64029101654887,
+          "coverage": 0.6666666666666666,
+          "attempts": 3
+        }
+      ],
+      "median_ms": 45.83304189145565
+    },
+    {
+      "scenario": "judge-reject",
+      "trials": [
+        {
+          "status": "failed",
+          "elapsed_ms": 44.74329203367233,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 44.63595803827047,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 44.87304191570729,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 45.802999986335635,
+          "coverage": 1.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 45.2281249454245,
+          "coverage": 1.0,
+          "attempts": 3
+        }
+      ],
+      "median_ms": 44.87304191570729
+    },
+    {
+      "scenario": "all-fail",
+      "trials": [
+        {
+          "status": "failed",
+          "elapsed_ms": 11.181707959622145,
+          "coverage": 0.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 10.211082990281284,
+          "coverage": 0.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 10.671708034351468,
+          "coverage": 0.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 10.004749987274408,
+          "coverage": 0.0,
+          "attempts": 3
+        },
+        {
+          "status": "failed",
+          "elapsed_ms": 10.010250029154122,
+          "coverage": 0.0,
+          "attempts": 3
+        }
+      ],
+      "median_ms": 10.211082990281284
+    }
+  ]
+}

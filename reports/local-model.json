@@ -1,0 +1,237 @@
+{
+  "run_id": "14c9dc99495d41719eac02aa134cdc75",
+  "backend": "live",
+  "question": "How should we operate a reliable retrieval service?",
+  "fingerprint": "d233970e324b511b923dc5da3e96d8bb4535c932ca55dc7c1ff8c0cee8909cb7",
+  "plan": {
+    "tasks": [
+      {
+        "id": "q1",
+        "question": "What are the key considerations for designing a reliable retrieval service?"
+      },
+      {
+        "id": "q2",
+        "question": "How can we ensure data consistency and accuracy in our retrieval service?"
+      },
+      {
+        "id": "q3",
+        "question": "What role does indexing play in improving the performance of a retrieval service?"
+      },
+      {
+        "id": "q4",
+        "question": "How can we handle errors and exceptions in our retrieval service?"
+      },
+      {
+        "id": "q5",
+        "question": "What are some strategies for optimizing query performance in a retrieval service?"
+      },
+      {
+        "id": "q6",
+        "question": "How can we evaluate the effectiveness of our retrieval service?"
+      }
+    ]
+  },
+  "results": {
+    "q1": {
+      "task_id": "q1",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Designing a reliable retrieval service requires evaluating recall at k and nDCG using versioned relevance judgments.",
+            "source_id": "retrieval",
+            "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments."
+          },
+          {
+            "claim": "A passing benchmark does not establish reliability under production traffic.",
+            "source_id": "evaluation",
+            "quote": "A passing benchmark does not establish reliability under production traffic."
+          },
+          {
+            "claim": "Publish immutable index snapshots so readers do not observe partially built indexes.",
+            "source_id": "operations",
+            "quote": "Publish immutable index snapshots so readers do not observe partially built indexes."
+          }
+        ]
+      },
+      "error": null
+    },
+    "q2": {
+      "task_id": "q2",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Ensure data consistency and accuracy in retrieval service by evaluating retrieval separately from generation, tracking recall at k and nDCG using versioned relevance judgments.",
+            "source_id": "retrieval",
+            "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments."
+          },
+          {
+            "claim": "Use separate development and test queries to ensure data consistency and accuracy in retrieval service.",
+            "source_id": "evaluation",
+            "quote": "Separate development and test queries."
+          },
+          {
+            "claim": "Implement measures to limit concurrent inference and enforce deadlines to ensure data consistency and accuracy in retrieval service.",
+            "source_id": "operations",
+            "quote": "Limit concurrent inference and enforce deadlines."
+          }
+        ]
+      },
+      "error": null
+    },
+    "q3": {
+      "task_id": "q3",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValidationError"
+    },
+    "q4": {
+      "task_id": "q4",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Errors and exceptions should be handled separately from retrieval.",
+            "source_id": "retrieval",
+            "quote": "Evaluate retrieval separately from generation."
+          },
+          {
+            "claim": "Concurrency control is necessary to prevent errors.",
+            "source_id": "operations",
+            "quote": "Limit concurrent inference and enforce deadlines."
+          },
+          {
+            "claim": "Reliability cannot be established by a single benchmark score.",
+            "source_id": "evaluation",
+            "quote": "A passing benchmark does not establish reliability under production traffic."
+          }
+        ]
+      },
+      "error": null
+    },
+    "q5": {
+      "task_id": "q5",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValidationError"
+    },
+    "q6": {
+      "task_id": "q6",
+      "attempt": 1,
+      "status": "failed",
+      "output": null,
+      "error": "ValidationError"
+    }
+  },
+  "events": {
+    "q1:1": {
+      "task_id": "q1",
+      "attempt": 1,
+      "started_at": 1796084390.394187,
+      "finished_at": 1796084393.9741812,
+      "status": "succeeded",
+      "error": null
+    },
+    "q2:1": {
+      "task_id": "q2",
+      "attempt": 1,
+      "started_at": 1796084390.404127,
+      "finished_at": 1796084397.148031,
+      "status": "succeeded",
+      "error": null
+    },
+    "q3:1": {
+      "task_id": "q3",
+      "attempt": 1,
+      "started_at": 1796084390.4108028,
+      "finished_at": 1796084399.966819,
+      "status": "failed",
+      "error": "ValidationError"
+    },
+    "q4:1": {
+      "task_id": "q4",
+      "attempt": 1,
+      "started_at": 1796084393.9746392,
+      "finished_at": 1796084402.397007,
+      "status": "succeeded",
+      "error": null
+    },
+    "q5:1": {
+      "task_id": "q5",
+      "attempt": 1,
+      "started_at": 1796084397.148415,
+      "finished_at": 1796084405.941555,
+      "status": "failed",
+      "error": "ValidationError"
+    },
+    "q6:1": {
+      "task_id": "q6",
+      "attempt": 1,
+      "started_at": 1796084399.967183,
+      "finished_at": 1796084409.624023,
+      "status": "failed",
+      "error": "ValidationError"
+    }
+  },
+  "judgment": {
+    "accepted": false,
+    "rationale": "Insufficient successful worker coverage"
+  },
+  "status": "failed",
+  "coverage": 0.5,
+  "findings": [
+    {
+      "claim": "Designing a reliable retrieval service requires evaluating recall at k and nDCG using versioned relevance judgments.",
+      "source_id": "retrieval",
+      "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments."
+    },
+    {
+      "claim": "A passing benchmark does not establish reliability under production traffic.",
+      "source_id": "evaluation",
+      "quote": "A passing benchmark does not establish reliability under production traffic."
+    },
+    {
+      "claim": "Publish immutable index snapshots so readers do not observe partially built indexes.",
+      "source_id": "operations",
+      "quote": "Publish immutable index snapshots so readers do not observe partially built indexes."
+    },
+    {
+      "claim": "Ensure data consistency and accuracy in retrieval service by evaluating retrieval separately from generation, tracking recall at k and nDCG using versioned relevance judgments.",
+      "source_id": "retrieval",
+      "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments."
+    },
+    {
+      "claim": "Use separate development and test queries to ensure data consistency and accuracy in retrieval service.",
+      "source_id": "evaluation",
+      "quote": "Separate development and test queries."
+    },
+    {
+      "claim": "Implement measures to limit concurrent inference and enforce deadlines to ensure data consistency and accuracy in retrieval service.",
+      "source_id": "operations",
+      "quote": "Limit concurrent inference and enforce deadlines."
+    },
+    {
+      "claim": "Errors and exceptions should be handled separately from retrieval.",
+      "source_id": "retrieval",
+      "quote": "Evaluate retrieval separately from generation."
+    },
+    {
+      "claim": "Concurrency control is necessary to prevent errors.",
+      "source_id": "operations",
+      "quote": "Limit concurrent inference and enforce deadlines."
+    },
+    {
+      "claim": "Reliability cannot be established by a single benchmark score.",
+      "source_id": "evaluation",
+      "quote": "A passing benchmark does not establish reliability under production traffic."
+    }
+  ],
+  "model": "llama3.2:latest",
+  "experiment_note": "Initial live integration before concise prompts and four-source retrieval."
+}

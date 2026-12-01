@@ -1,0 +1,119 @@
+{
+  "question": "How should we operate a reliable retrieval service?",
+  "fingerprint": "dea56bc8567416c17d1496f78576a0764855edc1edba0ba192d36b18e3b87307",
+  "plan": {
+    "tasks": [
+      {
+        "id": "retrieval",
+        "question": "How do we evaluate retrieval quality?"
+      },
+      {
+        "id": "resilience",
+        "question": "How do we handle worker failures and retry?"
+      },
+      {
+        "id": "operations",
+        "question": "What operational limits and logging are needed?"
+      }
+    ]
+  },
+  "results": {
+    "retrieval": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split.",
+            "source_id": "retrieval",
+            "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split."
+          }
+        ]
+      },
+      "error": null
+    },
+    "resilience": {
+      "task_id": "resilience",
+      "attempt": 3,
+      "status": "failed",
+      "output": null,
+      "error": "TimeoutError"
+    },
+    "operations": {
+      "task_id": "operations",
+      "attempt": 1,
+      "status": "succeeded",
+      "output": {
+        "findings": [
+          {
+            "claim": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes.",
+            "source_id": "operations",
+            "quote": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes."
+          }
+        ]
+      },
+      "error": null
+    }
+  },
+  "events": {
+    "retrieval:1": {
+      "task_id": "retrieval",
+      "attempt": 1,
+      "started_at": 1796084343.857653,
+      "finished_at": 1796084343.889836,
+      "status": "succeeded",
+      "error": null
+    },
+    "resilience:1": {
+      "task_id": "resilience",
+      "attempt": 1,
+      "started_at": 1796084343.857997,
+      "finished_at": 1796084343.9603,
+      "status": "retryable",
+      "error": "TimeoutError"
+    },
+    "operations:1": {
+      "task_id": "operations",
+      "attempt": 1,
+      "started_at": 1796084343.858259,
+      "finished_at": 1796084343.8898711,
+      "status": "succeeded",
+      "error": null
+    },
+    "resilience:2": {
+      "task_id": "resilience",
+      "attempt": 2,
+      "started_at": 1796084343.975169,
+      "finished_at": 1796084344.077493,
+      "status": "retryable",
+      "error": "TimeoutError"
+    },
+    "resilience:3": {
+      "task_id": "resilience",
+      "attempt": 3,
+      "started_at": 1796084344.104554,
+      "finished_at": 1796084344.205951,
+      "status": "failed",
+      "error": "TimeoutError"
+    }
+  },
+  "judgment": {
+    "accepted": true,
+    "rationale": "Fixture validates nonempty evidence; semantic review requires a live model."
+  },
+  "status": "partial",
+  "coverage": 0.6666666666666666,
+  "findings": [
+    {
+      "claim": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split.",
+      "source_id": "retrieval",
+      "quote": "Evaluate retrieval separately from generation. Track recall at k and nDCG using versioned relevance judgments. Compare lexical, dense, hybrid and reranked baselines on the same query split."
+    },
+    {
+      "claim": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes.",
+      "source_id": "operations",
+      "quote": "Record request identifiers and latency without logging secrets. Limit concurrent inference and enforce deadlines. Publish immutable index snapshots so readers do not observe partially built indexes."
+    }
+  ]
+}

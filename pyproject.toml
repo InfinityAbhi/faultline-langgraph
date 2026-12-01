@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "faultline-langgraph"
+version = "0.1.0"
+description = "Failure-aware parallel research workflows in LangGraph"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+dependencies = ["langgraph>=1.0.10,<2", "langgraph-checkpoint-sqlite>=3.0.1,<4", "httpx>=0.28,<1", "pydantic>=2.10,<3", "aiosqlite>=0.21,<1"]
+
+[project.scripts]
+faultline = "faultline.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9.0.3,<10", "pytest-asyncio>=1,<2", "pytest-cov>=6,<8", "ruff>=0.11,<1", "pip-audit>=2.9,<3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faultline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-ra"
+markers = ["browser: runs an actual Chromium browser"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
